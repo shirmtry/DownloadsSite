@@ -1,0 +1,81 @@
+;;;;;;;;;;;;;;;;;;;;;;;;<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10172a">
+  <title>DWP301c và AgentRouter | Tải ứng dụng</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      color: #eef2ff;
+      background: #10172a;
+      --panel: #182239;
+      --muted: #aab6cc;
+      --blue: #79a7ff;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 28px 16px;
+      background: radial-gradient(ellipse at 15% 0%, rgba(55, 117, 238, .2), transparent 35rem), #10172a;
+    }
+    main { width: min(100%, 760px); }
+    h1 { margin: 0 0 10px; font-size: clamp(26px, 5vw, 38px); }
+    .intro, .note { color: var(--muted); line-height: 1.6; }
+    .downloads { display: grid; gap: 16px; margin: 26px 0; }
+    article {
+      padding: 22px;
+      border: 1px solid #2a3650;
+      border-radius: 16px;
+      background: var(--panel);
+    }
+    h2 { margin: 0 0 8px; font-size: 20px; }
+    article p { color: var(--muted); line-height: 1.55; }
+    a.button {
+      display: inline-block;
+      padding: 11px 16px;
+      border-radius: 10px;
+      background: #3775ee;
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    a.button:hover { background: #4a83f0; }
+    .note {
+      padding: 14px 16px;
+      border-left: 3px solid var(--blue);
+      border-radius: 8px;
+      background: rgba(24, 34, 57, .75);
+      font-size: 14px;
+    }
+    code { color: #dce7ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tải ứng dụng DWP301c &amp; AgentRouter</h1>
+    <p class="intro">Hai ứng dụng Windows độc lập. Không cần GitHub để tải.</p>
+
+    <section class="downloads" aria-label="Ứng dụng">
+      <article>
+        <h2>AgentRouter Setup for OpenCode</h2>
+        <p>Cài OpenCode CLI, cấu hình AgentRouter bằng OpenAI-compatible endpoint và kiểm tra DeepSeek. Mặc định chỉ bật deepseek-v4.1-flash; có thể thêm, tắt hoặc xóa model trong ứng dụng. Cần Node.js/npm. API key được nhập khi chạy và mã hóa bằng Windows DPAPI cho tài khoản hiện tại; không nhúng trong file tải xuống.</p>
+        <a class="button" href="/AgentRouterSetup.exe" download>Tải AgentRouterSetup.exe</a>
+      </article>
+      <article>
+        <h2>DWP301c Quiz</h2>
+        <p>Ứng dụng luyện tập desktop với 668 câu hỏi không trùng, tự chấm và chuyển câu ngay sau khi trả lời.</p>
+        <a class="button" href="/DWP301cQuiz.exe" download>Tải DWP301cQuiz.exe</a>
+      </article>
+    </section>
+
+    <p class="note">Quiz cần Microsoft Edge WebView2 Runtime (thường đã có trên Windows 10/11). Windows có thể hiện cảnh báo SmartScreen vì file chưa được ký bằng chứng thư nhà phát hành.</p>
+  </main>
+</body>
+</html>
